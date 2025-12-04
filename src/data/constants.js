@@ -11,7 +11,7 @@ export const Bio = {
     "I’m a creative and driven individual with a passion for building impactful digital experiences. I thrive on solving real-world problems through design and technology, always eager to learn, adapt, and deliver high-quality results.",
   github: "https://github.com/KapadiaOm",
   resume:
-    "https://drive.google.com/file/d/1UuTUu3zqLm8Fp41b3jroIgQlO-Wy13w_/view?usp=sharing",
+    "https://drive.google.com/file/d/1pdza4SFZL4WK31CSnuv2fd6DiP28GhCD/view?usp=sharing",
   linkedin: "https://www.linkedin.com/in/om-kapadia-249084261/",
   insta: "https://www.instagram.com/rishav_chanda/",
 };
